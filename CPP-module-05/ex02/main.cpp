@@ -76,4 +76,34 @@ int main()
     {
         std::cout << "Exception: " << e.what() << std::endl;
     }
+
+        std::cout << "--------- Test 6 ----------" << std::endl;
+    {
+        Bureaucrat a("a", 26);
+        Bureaucrat b("b", 25);
+        Bureaucrat c("c", 6);
+        Bureaucrat d("d", 5);
+        PresidentialPardonForm form("Arthur");
+        a.signForm(form);
+        b.signForm(form);
+        c.executeForm(form);
+        d.executeForm(form);
+    }
+
+       std::cout << "--------- Test 7 make----------" << std::endl;
+    {
+        Bureaucrat boss("boss", 1);
+        AForm* forms[3];
+        forms[0] = new ShrubberyCreationForm("poly");
+        forms[1] = new RobotomyRequestForm("Zaphod");
+        forms[2] = new PresidentialPardonForm("Ford");
+        for (int i = 0; i < 3; i++)
+        {
+            boss.signForm(*forms[i]);
+            boss.executeForm(*forms[i]);
+        }
+        for (int i = 0; i < 3; i++)
+            delete forms[i];
+    }
+
 }
