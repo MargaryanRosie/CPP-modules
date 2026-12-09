@@ -1,7 +1,14 @@
 #ifndef SCALARCONVERTER_HPP
 #define SCALARCONVERTER_HPP
 
+#include <iostream>
+#include <iomanip>
+#include <sstream>
 #include <string>
+#include <cstdlib>
+#include <cerrno>
+#include <climits>
+#include <limits>
 #include <cctype>
 
 class ScalarConverter
